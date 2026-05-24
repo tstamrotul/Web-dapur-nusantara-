@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #724b0b;
+}
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://i.pinimg.com/736x/0b/ac/56/0bac564fe3bef9b4bf90cf3501f05867.jpg');
+
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.navbar {
+  padding-top: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 20px;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.script-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 70px;
+  color: #d4af37;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  letter-spacing: 10px;
+}
+
+.hero-content p {
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.makanan-container{
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.makanan-card{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.reverse{
+  flex-direction: row-reverse;
+}
+
+.gambar img{
+  width: 300px;
+  border-radius: 15px;
+}
+
+.deskripsi{
+  flex: 1;
+}
+
+.deskripsi h2{
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.deskripsi p{
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.makanan-container{
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background:#613e06;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 20px;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}

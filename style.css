@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #663a18;
+}
+
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://i.pinimg.com/1200x/5c/75/b2/5c75b227205a3c1845fb122e1deaf420.jpg');
+
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.navbar {
+  padding-top: 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 20px;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #d4af37 !important;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.script-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 70px;
+  color: #d4af37;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  letter-spacing: 10px;
+}
+
+.hero-content p {
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.line {
+  width: 120px;
+  height: 2px;
+  background: #d4af37;
+  margin: 20px auto;
+}
+
+.story-section {
+  padding: 100px 0;
+  background: rgb(154, 97, 50);
+}
+
+.story-text h1 {
+  font-size: 45px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  color: #fcfcfc;
+}
+
+.story-text p {
+  margin-top: 20px;
+  color: #777;
+  line-height: 1.9;
+  padding: 0 40px;
+}
+
+.story-text a {
+  text-decoration: none;
+  color: #d4af37;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.small-line {
+  width: 60px;
+  height: 2px;
+  background: #d4af37;
+  margin: 20px auto;
+}
+
+/* Section Our Story */
+.our-story {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+    background-color: #b17940;
+    flex-wrap: wrap;
+}
+
+/* Text Content */
+.story-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.story-text h3 {
+    font-size: 48px;
+    color: #ffffff;
+    font-family: "Brush Script MT", cursive;
+    margin-bottom: 10px;
+}
+
+.story-text h1 {
+    font-size: 60px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.story-text .line {
+    width: 80px;
+    height: 4px;
+    background-color: #fffbf0;
+    margin-bottom: 25px;
+}
+
+.story-text p {
+    font-size: 22px;
+    line-height: 1.8;
+    color: #ffffff;
+    max-width: 700px;
+}
+
+/* Image Content */
+.story-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 300px;
+}
+
+.story-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(168, 112, 28, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.story-image img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+  background-color: #9b6334;
+  padding: 70px 100px 30px;
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.footer-box {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-box h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.footer-box p,
+.footer-box a {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #111;
+  text-decoration: none;
+}
+
+.footer-box a:hover {
+  color: rgb(255, 255, 255);
+  transition: 0.3s;
+}
+
